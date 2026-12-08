@@ -1,0 +1,58 @@
+# ================= MÔI TRƯỜNG ẢO =================
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# ================= PYTHON CACHE & BUILD =================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ================= DATASET (KHÔNG PUSH LÊN GITHUB) =================
+data/raw/
+data/processed/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.parquet
+*.tsv
+*.csv
+
+# ================= TRỌNG SỐ & ARTIFACTS SAU TRAIN =================
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# ================= KẾT QUẢ BIỂU ĐỒ & LOG =================
+# Chặn toàn bộ ảnh/JSON sinh ra khi chạy code (xóa dòng outputs/ nếu bạn muốn lưu ảnh báo cáo lên GitHub)
+outputs/
+*.log
+wandb/
+runs/
+
+# ================= IDE & HỆ ĐIỀU HÀNH =================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
