@@ -18,9 +18,15 @@ dist/
 .mypy_cache/
 .ipynb_checkpoints/
 
-# ================= DATASET (KHÔNG PUSH LÊN GITHUB) =================
-data/raw/
-data/processed/
+# ================= DATASET (GIỮ CẤU TRÚC THƯ MỤC, KHÔNG PUSH DỮ LIỆU LỚN) =================
+data/raw/*
+!data/raw/fakeddit/
+data/raw/fakeddit/*
+!data/raw/fakeddit/dataset_info.json
+
+data/processed/*
+!data/processed/.gitkeep
+
 *.zip
 *.tar
 *.tar.gz
@@ -31,7 +37,15 @@ data/processed/
 *.csv
 
 # ================= TRỌNG SỐ & ARTIFACTS SAU TRAIN =================
-checkpoints/
+checkpoints/*
+!checkpoints/.gitkeep
+
+models/*
+!models/.gitkeep
+!models/faiss_store/
+models/faiss_store/*
+!models/faiss_store/.gitkeep
+
 *.pth
 *.pt
 *.ckpt
@@ -40,10 +54,25 @@ checkpoints/
 *.joblib
 *.h5
 *.onnx
+*.index
 
 # ================= KẾT QUẢ BIỂU ĐỒ & LOG =================
-# Chặn toàn bộ ảnh/JSON sinh ra khi chạy code (xóa dòng outputs/ nếu bạn muốn lưu ảnh báo cáo lên GitHub)
-outputs/
+outputs/*
+!outputs/eda/
+outputs/eda/*
+!outputs/eda/.gitkeep
+!outputs/eval/
+outputs/eval/*
+!outputs/eval/.gitkeep
+!outputs/plots/
+outputs/plots/*
+!outputs/plots/.gitkeep
+
+logs/*
+!logs/download/
+logs/download/*
+!logs/download/.gitkeep
+
 *.log
 wandb/
 runs/

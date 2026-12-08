@@ -1,6 +1,11 @@
 # Định dạng: <điều_kiện> | <nhãn_lớp_mục_tiêu> | <trọng_số_ưu_tiên> | <mô_tả>
-# Lưu ý: Nhãn mặc định cho 2_way_label là: 0 = Fake, 1 = Real
-upper_ratio > 0.45 and excl_count >= 2 | Fake | 1.5 | Tiêu đề viết hoa nhiều và lạm dụng dấu chấm than (dấu hiệu giật tít/clickbait)
+# Nhãn mặc định 2_way_label: 0 = Fake, 1 = Real
+
+# --- Luật ngôn ngữ (áp dụng cho cả tiếng Anh & tiếng Việt) ---
+upper_ratio > 0.45 and excl_count >= 2 | Fake | 1.5 | Tiêu đề viết hoa quá nhiều kèm nhiều dấu chấm than (dấu hiệu giật tít/clickbait)
 word_count <= 2 and excl_count >= 1 | Fake | 1.3 | Tiêu đề quá ngắn kèm dấu cảm thán, thiếu ngữ cảnh xác thực
-upvote_ratio < 0.65 and num_comments > 30 | Fake | 1.4 | Tỷ lệ upvote thấp nhưng tranh cãi cao (dấu hiệu bài đăng gây nghi ngờ)
-upvote_ratio >= 0.90 and score >= 100 and upper_ratio < 0.15 | Real | 1.3 | Điểm tương tác cao, tỷ lệ đồng thuận lớn và tiêu đề trung tính
+excl_count >= 3 or quest_count >= 3 | Fake | 1.4 | Lạm dụng dấu chấm than/hỏi chấm liên tiếp gây kích động
+
+# --- Luật tương tác mạng xã hội (tự động bỏ qua khi test báo điện tử không có metadata) ---
+upvote_ratio < 0.65 and num_comments > 30 | Fake | 1.4 | Tỷ lệ đồng thuận thấp nhưng tranh cãi cao (dấu hiệu bài đăng gây nghi ngờ)
+upvote_ratio >= 0.90 and score >= 100 and upper_ratio < 0.15 | Real | 1.3 | Điểm tương tác cao, đồng thuận lớn và tiêu đề trung tính

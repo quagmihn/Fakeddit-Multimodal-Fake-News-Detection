@@ -1,0 +1,41 @@
+{
+  "dataset_name": "Fakeddit_100K_Balanced_Multimodal",
+  "seed": 42,
+  "total_samples": 100000,
+  "classes": {
+    "0": "Real",
+    "1": "Fake"
+  },
+  "class_balance": {
+    "Real": 50000,
+    "Fake": 50000
+  },
+  "splits": {
+    "train": {
+      "total": 70000,
+      "Real": 35000,
+      "Fake": 35000
+    },
+    "validation": {
+      "total": 15000,
+      "Real": 7500,
+      "Fake": 7500
+    },
+    "test": {
+      "total": 15000,
+      "Real": 7500,
+      "Fake": 7500
+    }
+  },
+  "source_files": {
+    "train": "multimodal_train.tsv",
+    "validation": "multimodal_validate.tsv",
+    "test": "multimodal_test_public.tsv"
+  },
+  "modality": "text + image",
+  "text_column": "clean_title",
+  "image_column": "image_file",
+  "label_column": "2_way_label",
+  "image_format": "JPEG",
+  "notes": "Samples selected independently from the original Fakeddit Train/Validation/Test splits; no cross-split reassignment."
+}
