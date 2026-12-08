@@ -4,7 +4,7 @@ import numpy as np
 import torch
 import torch.nn as nn
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 PLOT_DIR = BASE_DIR / "outputs" / "plots"
 
 

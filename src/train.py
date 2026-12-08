@@ -19,7 +19,7 @@ from model import (
 )
 
 # ================= CẤU HÌNH HUẤN LUYỆN (TỐI ƯU RTX 3050 6GB + 12GB RAM) =================
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data" / "processed"
 CHECKPOINT_DIR = BASE_DIR / "checkpoints"
 OUTPUT_DIR = BASE_DIR / "outputs"

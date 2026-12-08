@@ -20,7 +20,7 @@ from tqdm import tqdm
 from model import extract_engineered_features, tokenize_text
 
 # ================= CẤU HÌNH ĐƯỜNG DẪN TƯƠNG ĐỐI =================
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 RAW_FAKEDDIT_DIR = BASE_DIR / "data" / "raw" / "fakeddit"
 PROCESSED_DIR = BASE_DIR / "data" / "processed"
 CHECKPOINT_DIR = BASE_DIR / "checkpoints"

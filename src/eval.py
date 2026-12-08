@@ -21,7 +21,7 @@ from tqdm import tqdm
 
 from model import FakedditMultimodalDataset, MultimodalFakedditNet, get_loss_function
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data" / "processed"
 CHECKPOINT_DIR = BASE_DIR / "checkpoints"
 OUTPUT_DIR = BASE_DIR / "outputs"
